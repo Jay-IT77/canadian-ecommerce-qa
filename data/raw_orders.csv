@@ -1,0 +1,124 @@
+order_id,customer_id,customer_name,province,product_id,product_name,category,quantity,unit_price_cad,subtotal_cad,tax_rate,tax_amount_cad,total_cad,order_date,status
+ORD-0001,C002,Emma Singh,ON,P001,Wireless Headphones,Electronics,3,89.99,269.97,0.13,35.1,305.07,2024-05-05,completed
+ORD-0002,C003,Noah Patel,BC,P002,Running Shoes,Footwear,5,129.99,649.95,0.12,77.99,727.94,2024-02-14,pending
+ORD-0003,C007,James Nguyen,ON,P001,Wireless Headphones,Electronics,1,89.99,89.99,0.13,11.7,101.69,2024-02-17,completed
+ORD-0004,C004,Olivia MacDonald,NS,P001,Wireless Headphones,Electronics,5,89.99,449.95,0.15,67.49,517.44,2024-04-11,pending
+ORD-0005,C007,James Nguyen,ON,P004,Winter Jacket,Clothing,4,199.99,799.96,0.13,103.99,903.95,2024-10-28,completed
+ORD-0006,C001,Liam Tremblay,QC,P003,Coffee Maker,Appliances,4,59.99,239.96,0.14975,35.93,275.89,2024-06-23,completed
+ORD-0007,C003,Noah Patel,BC,P004,Winter Jacket,Clothing,3,199.99,599.97,0.12,72.0,671.97,2024-02-22,completed
+ORD-0008,C007,James Nguyen,ON,P002,Running Shoes,Footwear,3,129.99,389.97,0.13,50.7,440.67,2024-06-25,pending
+ORD-0009,C005,William Chen,AB,P001,Wireless Headphones,Electronics,4,89.99,359.96,0.05,18.0,377.96,2024-10-01,completed
+ORD-0010,C007,James Nguyen,ON,P002,Running Shoes,Footwear,5,129.99,649.95,0.13,84.49,734.44,2024-05-30,pending
+ORD-0011,C006,,MB,P004,Winter Jacket,Clothing,1,199.99,199.99,0.12,24.0,223.99,2024-01-24,completed
+ORD-0012,C005,,AB,P002,Running Shoes,Footwear,2,129.99,259.98,0.05,13.0,272.98,2024-02-21,returned
+ORD-0013,C005,,AB,P008,Water Bottle,Sports,3,24.99,74.97,0.05,3.75,78.72,2024-03-24,completed
+ORD-0014,C006,Sophia Kowalski,MB,P004,Winter Jacket,Clothing,3,199.99,599.97,0.12,72.0,671.97,2024-12-25,completed
+ORD-0015,C003,Noah Patel,BC,P004,Winter Jacket,Clothing,2,199.99,399.98,0.12,48.0,447.98,2024-08-24,returned
+ORD-0016,C005,William Chen,AB,P004,Winter Jacket,Clothing,3,199.99,599.97,0.05,30.0,629.97,2024-01-29,completed
+ORD-0017,C001,Liam Tremblay,QC,P006,Blender,Appliances,4,79.99,319.96,0.14975,47.91,367.87,2024-05-17,completed
+ORD-0018,C004,Olivia MacDonald,NS,P006,Blender,Appliances,2,79.99,159.98,0.15,24.0,183.98,2024-12-01,returned
+ORD-0019,C007,James Nguyen,ON,P008,Water Bottle,Sports,2,24.99,49.98,0.13,6.5,56.48,2024-05-15,completed
+ORD-0020,C004,Olivia MacDonald,NS,P005,Yoga Mat,Sports,5,39.99,199.95,0.15,29.99,229.94,2024-08-07,pending
+ORD-0021,C007,James Nguyen,ON,P006,Blender,Appliances,2,79.99,159.98,0.05,8.0,167.98,2024-03-11,pending
+ORD-0022,C008,Ava Okafor,BC,P002,Running Shoes,Footwear,1,129.99,129.99,0.05,6.5,136.49,2024-02-26,completed
+ORD-0023,C003,Noah Patel,BC,P007,Laptop Stand,Electronics,5,49.99,249.95,0.05,12.5,262.45,2024-02-02,returned
+ORD-0024,C007,James Nguyen,ON,P008,Water Bottle,Sports,5,24.99,124.95,0.13,16.24,141.19,2024-05-08,pending
+ORD-0025,C001,Liam Tremblay,QC,P002,Running Shoes,Footwear,5,129.99,649.95,0.14975,97.33,747.28,2024-05-16,completed
+ORD-0026,C002,Emma Singh,ON,P005,Yoga Mat,Sports,4,39.99,159.96,0.13,20.79,180.75,2024-03-21,returned
+ORD-0027,C001,Liam Tremblay,QC,P005,Yoga Mat,Sports,5,39.99,199.95,0.14975,29.94,229.89,2024-04-01,pending
+ORD-0028,C002,Emma Singh,ON,P005,Yoga Mat,Sports,5,39.99,199.95,0.13,25.99,225.94,2024-11-07,completed
+ORD-0029,C003,Noah Patel,BC,P006,Blender,Appliances,2,79.99,159.98,0.12,19.2,179.18,2024-10-03,pending
+ORD-0030,C001,Liam Tremblay,QC,P006,Blender,Appliances,4,79.99,319.96,0.14975,47.91,367.87,2024-01-10,completed
+ORD-0031,C006,Sophia Kowalski,MB,P005,Yoga Mat,Sports,-1,39.99,79.98,0.12,9.6,89.58,2024-01-30,completed
+ORD-0032,C002,Emma Singh,ON,P002,Running Shoes,Footwear,-1,129.99,519.96,0.13,67.59,587.55,2024-02-05,pending
+ORD-0033,C003,Noah Patel,BC,P003,Coffee Maker,Appliances,4,59.99,239.96,0.12,28.8,268.76,2024-10-08,completed
+ORD-0034,C005,William Chen,AB,P007,Laptop Stand,Electronics,2,49.99,99.98,0.05,5.0,104.98,2024-10-03,completed
+ORD-0035,C005,William Chen,AB,P007,Laptop Stand,Electronics,3,49.99,149.97,0.05,7.5,157.47,2024-08-12,pending
+ORD-0036,C008,Ava Okafor,BC,P002,Running Shoes,Footwear,2,129.99,259.98,0.12,31.2,291.18,2024-04-25,completed
+ORD-0037,C006,Sophia Kowalski,MB,P001,Wireless Headphones,Electronics,5,89.99,449.95,0.12,53.99,503.94,2024-10-10,completed
+ORD-0038,C004,Olivia MacDonald,NS,P001,Wireless Headphones,Electronics,1,89.99,89.99,0.15,13.5,103.49,2024-12-28,completed
+ORD-0039,C004,Olivia MacDonald,NS,P002,Running Shoes,Footwear,1,129.99,129.99,0.15,19.5,149.49,2024-06-18,completed
+ORD-0040,C004,Olivia MacDonald,NS,P005,Yoga Mat,Sports,4,39.99,159.96,0.15,23.99,183.95,2024-04-19,pending
+ORD-0041,C003,Noah Patel,BC,P008,Water Bottle,Sports,2,24.99,49.98,0.12,6.0,55.98,2099-01-01,returned
+ORD-0042,C004,Olivia MacDonald,NS,P002,Running Shoes,Footwear,1,129.99,129.99,0.15,19.5,149.49,2099-01-01,returned
+ORD-0043,C006,Sophia Kowalski,MB,P007,Laptop Stand,Electronics,4,49.99,199.96,0.12,24.0,223.96,2024-08-27,completed
+ORD-0044,C002,Emma Singh,ON,P001,Wireless Headphones,Electronics,4,89.99,359.96,0.13,46.79,406.75,2024-06-22,completed
+ORD-0045,C004,Olivia MacDonald,NS,P004,Winter Jacket,Clothing,2,199.99,399.98,0.15,60.0,459.98,2024-10-01,returned
+ORD-0046,C003,Noah Patel,BC,P007,Laptop Stand,Electronics,2,49.99,99.98,0.12,12.0,111.98,2024-05-22,returned
+ORD-0047,C004,Olivia MacDonald,NS,P002,Running Shoes,Footwear,4,129.99,519.96,0.15,77.99,597.95,2024-10-08,completed
+ORD-0048,C001,Liam Tremblay,QC,P001,Wireless Headphones,Electronics,1,89.99,89.99,0.14975,13.48,103.47,2024-05-01,completed
+ORD-0049,C007,James Nguyen,ON,P008,Water Bottle,Sports,4,24.99,99.96,0.13,12.99,112.95,2024-04-19,returned
+ORD-0050,C001,Liam Tremblay,QC,P003,Coffee Maker,Appliances,4,59.99,239.96,0.14975,35.93,275.89,2024-01-02,returned
+ORD-0051,C005,William Chen,AB,P008,Water Bottle,Sports,3,24.99,74.97,0.05,3.75,78.72,2024-08-04,pending
+ORD-0052,C008,Ava Okafor,BC,P003,Coffee Maker,Appliances,2,59.99,119.98,0.12,14.4,134.38,2024-05-31,completed
+ORD-0053,C001,Liam Tremblay,QC,P001,Wireless Headphones,Electronics,3,89.99,269.97,0.14975,40.43,310.4,2024-01-30,completed
+ORD-0054,C008,Ava Okafor,BC,P003,Coffee Maker,Appliances,1,59.99,59.99,0.12,7.2,67.19,2024-09-17,completed
+ORD-0055,C003,Noah Patel,BC,P002,Running Shoes,Footwear,5,129.99,649.95,0.12,77.99,727.94,2024-02-04,completed
+ORD-0056,C007,James Nguyen,ON,P002,Running Shoes,Footwear,5,129.99,649.95,0.13,84.49,734.44,2024-05-06,pending
+ORD-0057,C001,Liam Tremblay,QC,P002,Running Shoes,Footwear,4,129.99,519.96,0.14975,77.86,597.82,2024-12-02,pending
+ORD-0058,C006,Sophia Kowalski,MB,P005,Yoga Mat,Sports,2,39.99,79.98,0.12,9.6,89.58,2024-12-08,completed
+ORD-0059,C004,Olivia MacDonald,NS,P005,Yoga Mat,Sports,4,39.99,159.96,0.15,23.99,183.95,2024-03-08,completed
+ORD-0060,C008,Ava Okafor,BC,P006,Blender,Appliances,1,79.99,79.99,0.12,9.6,89.59,2024-01-05,returned
+ORD-0061,C002,Emma Singh,ON,P002,Running Shoes,Footwear,5,129.99,649.95,0.13,84.49,734.44,2024-04-19,pending
+ORD-0062,C005,William Chen,AB,P003,Coffee Maker,Appliances,3,59.99,179.97,0.05,9.0,188.97,2024-02-05,completed
+ORD-0063,C006,Sophia Kowalski,MB,P005,Yoga Mat,Sports,2,39.99,79.98,0.12,9.6,89.58,2024-08-12,pending
+ORD-0064,C005,William Chen,AB,P001,Wireless Headphones,Electronics,5,89.99,449.95,0.05,22.5,472.45,2024-06-02,completed
+ORD-0065,C003,Noah Patel,BC,P005,Yoga Mat,Sports,1,39.99,39.99,0.12,4.8,44.79,2024-02-24,pending
+ORD-0066,C003,Noah Patel,BC,P005,Yoga Mat,Sports,3,39.99,119.97,0.12,14.4,134.37,2024-11-05,completed
+ORD-0067,C006,Sophia Kowalski,MB,P004,Winter Jacket,Clothing,3,199.99,599.97,0.12,72.0,671.97,2024-09-15,returned
+ORD-0068,C005,William Chen,AB,P001,Wireless Headphones,Electronics,1,89.99,89.99,0.05,4.5,94.49,2024-11-20,returned
+ORD-0069,C005,William Chen,AB,P001,Wireless Headphones,Electronics,1,89.99,89.99,0.05,4.5,94.49,2024-06-19,completed
+ORD-0070,C005,William Chen,AB,P003,Coffee Maker,Appliances,4,59.99,239.96,0.05,12.0,251.96,2024-10-09,returned
+ORD-0071,C001,Liam Tremblay,QC,P002,Running Shoes,Footwear,1,129.99,129.99,0.14975,19.47,149.46,2024-12-19,completed
+ORD-0072,C001,Liam Tremblay,QC,P006,Blender,Appliances,5,79.99,399.95,0.14975,59.89,459.84,2024-10-09,completed
+ORD-0073,C007,James Nguyen,ON,P003,Coffee Maker,Appliances,1,59.99,59.99,0.13,7.8,67.79,2024-06-06,completed
+ORD-0074,C001,Liam Tremblay,QC,P006,Blender,Appliances,2,79.99,159.98,0.14975,23.96,183.94,2024-12-15,completed
+ORD-0075,C002,Emma Singh,ON,P006,Blender,Appliances,5,79.99,399.95,0.13,51.99,451.94,2024-07-27,pending
+ORD-0076,C003,Noah Patel,BC,P004,Winter Jacket,Clothing,2,199.99,399.98,0.12,48.0,447.98,2024-03-31,returned
+ORD-0077,C001,Liam Tremblay,QC,P003,Coffee Maker,Appliances,3,59.99,179.97,0.14975,26.95,206.92,2024-07-29,completed
+ORD-0078,C005,William Chen,AB,P003,Coffee Maker,Appliances,1,59.99,59.99,0.05,3.0,62.99,2024-07-14,completed
+ORD-0079,C008,Ava Okafor,BC,P004,Winter Jacket,Clothing,2,199.99,399.98,0.12,48.0,447.98,2024-08-23,completed
+ORD-0080,C005,William Chen,AB,P004,Winter Jacket,Clothing,2,199.99,399.98,0.05,20.0,419.98,2024-01-13,completed
+ORD-0081,C007,James Nguyen,ON,P006,Blender,Appliances,3,79.99,239.97,0.13,31.2,271.17,2024-02-05,completed
+ORD-0082,C006,Sophia Kowalski,MB,P007,Laptop Stand,Electronics,5,49.99,249.95,0.12,29.99,279.94,2024-06-18,completed
+ORD-0083,C002,Emma Singh,ON,P005,Yoga Mat,Sports,2,39.99,79.98,0.13,10.4,90.38,2024-10-24,completed
+ORD-0084,C001,Liam Tremblay,QC,P002,Running Shoes,Footwear,5,129.99,649.95,0.14975,97.33,747.28,2024-08-10,completed
+ORD-0085,C006,Sophia Kowalski,MB,P007,Laptop Stand,Electronics,5,49.99,249.95,0.12,29.99,279.94,2024-09-18,completed
+ORD-0086,C007,James Nguyen,ON,P004,Winter Jacket,Clothing,3,199.99,599.97,0.13,78.0,677.97,2024-01-23,returned
+ORD-0087,C001,Liam Tremblay,QC,P004,Winter Jacket,Clothing,3,199.99,599.97,0.14975,89.85,689.82,2024-08-08,completed
+ORD-0088,C006,Sophia Kowalski,MB,P006,Blender,Appliances,1,79.99,79.99,0.12,9.6,89.59,2024-06-02,pending
+ORD-0089,C005,William Chen,AB,P007,Laptop Stand,Electronics,3,49.99,149.97,0.05,7.5,157.47,2024-07-25,completed
+ORD-0090,C003,Noah Patel,BC,P004,Winter Jacket,Clothing,4,199.99,799.96,0.12,96.0,895.96,2024-12-06,returned
+ORD-0091,C003,Noah Patel,BC,P005,Yoga Mat,Sports,4,39.99,159.96,0.12,19.2,179.16,2024-10-07,completed
+ORD-0092,C005,William Chen,AB,P005,Yoga Mat,Sports,2,39.99,79.98,0.05,4.0,83.98,2024-08-08,pending
+ORD-0093,C006,Sophia Kowalski,MB,P008,Water Bottle,Sports,4,24.99,99.96,0.12,12.0,111.96,2024-08-14,completed
+ORD-0094,C008,Ava Okafor,BC,P003,Coffee Maker,Appliances,1,59.99,59.99,0.12,7.2,67.19,2024-05-25,pending
+ORD-0095,C006,Sophia Kowalski,MB,P002,Running Shoes,Footwear,2,129.99,259.98,0.12,31.2,291.18,2024-12-10,completed
+ORD-0096,C004,Olivia MacDonald,NS,P004,Winter Jacket,Clothing,2,199.99,399.98,0.15,60.0,459.98,2024-01-13,completed
+ORD-0097,C004,Olivia MacDonald,NS,P008,Water Bottle,Sports,5,24.99,124.95,0.15,18.74,143.69,2024-02-07,returned
+ORD-0098,C007,James Nguyen,ON,P004,Winter Jacket,Clothing,4,199.99,799.96,0.13,103.99,903.95,2024-09-10,returned
+ORD-0099,C004,Olivia MacDonald,NS,P003,Coffee Maker,Appliances,1,59.99,59.99,0.15,9.0,68.99,2024-02-24,returned
+ORD-0100,C004,Olivia MacDonald,NS,P003,Coffee Maker,Appliances,5,59.99,299.95,0.15,44.99,344.94,2024-08-25,completed
+ORD-0101,C004,Olivia MacDonald,NS,P002,Running Shoes,Footwear,4,129.99,519.96,0.15,77.99,597.95,2024-03-09,returned
+ORD-0102,C006,Sophia Kowalski,MB,P008,Water Bottle,Sports,5,24.99,124.95,0.12,14.99,139.94,2024-09-15,returned
+ORD-0103,C008,Ava Okafor,BC,P003,Coffee Maker,Appliances,4,59.99,239.96,0.12,28.8,268.76,2024-08-18,completed
+ORD-0104,C004,Olivia MacDonald,NS,P005,Yoga Mat,Sports,5,39.99,199.95,0.15,29.99,229.94,2024-09-05,completed
+ORD-0105,C005,William Chen,AB,P008,Water Bottle,Sports,1,24.99,24.99,0.05,1.25,26.24,2024-12-31,completed
+ORD-0106,C004,Olivia MacDonald,NS,P005,Yoga Mat,Sports,3,39.99,119.97,0.15,18.0,137.97,2024-06-12,pending
+ORD-0107,C002,Emma Singh,ON,P003,Coffee Maker,Appliances,2,59.99,119.98,0.13,15.6,135.58,2024-04-28,returned
+ORD-0108,C003,Noah Patel,BC,P004,Winter Jacket,Clothing,1,199.99,199.99,0.12,24.0,223.99,2024-07-31,returned
+ORD-0109,C006,Sophia Kowalski,MB,P008,Water Bottle,Sports,4,24.99,99.96,0.12,12.0,111.96,2024-02-01,completed
+ORD-0110,C007,James Nguyen,ON,P007,Laptop Stand,Electronics,5,49.99,249.95,0.13,32.49,282.44,2024-12-22,completed
+ORD-0111,C007,James Nguyen,ON,P008,Water Bottle,Sports,1,24.99,24.99,0.13,3.25,28.24,2024-06-29,completed
+ORD-0112,C007,James Nguyen,ON,P007,Laptop Stand,Electronics,5,49.99,249.95,0.13,32.49,282.44,2024-10-06,pending
+ORD-0113,C004,Olivia MacDonald,NS,P008,Water Bottle,Sports,2,24.99,49.98,0.15,7.5,57.48,2024-05-19,returned
+ORD-0114,C008,Ava Okafor,BC,P001,Wireless Headphones,Electronics,4,89.99,359.96,0.12,43.2,403.16,2024-06-21,returned
+ORD-0115,C003,Noah Patel,BC,P008,Water Bottle,Sports,2,24.99,49.98,0.12,6.0,55.98,2024-11-14,pending
+ORD-0116,C001,Liam Tremblay,QC,P007,Laptop Stand,Electronics,5,49.99,249.95,0.14975,37.43,287.38,2024-10-15,completed
+ORD-0117,C002,Emma Singh,ON,P007,Laptop Stand,Electronics,2,49.99,99.98,0.13,13.0,112.98,2024-08-24,completed
+ORD-0118,C001,Liam Tremblay,QC,P005,Yoga Mat,Sports,4,39.99,159.96,0.14975,23.95,183.91,2024-06-16,completed
+ORD-0119,C008,Ava Okafor,BC,P006,Blender,Appliances,3,79.99,239.97,0.12,28.8,268.77,2024-07-13,completed
+ORD-0120,C007,James Nguyen,ON,P005,Yoga Mat,Sports,1,39.99,39.99,0.13,5.2,45.19,2024-08-28,completed
+ORD-0001,C002,Emma Singh,ON,P001,Wireless Headphones,Electronics,3,89.99,269.97,0.13,35.1,305.07,2024-05-05,completed
+ORD-0002,C003,Noah Patel,BC,P002,Running Shoes,Footwear,5,129.99,649.95,0.12,77.99,727.94,2024-02-14,pending
+ORD-0003,C007,James Nguyen,ON,P001,Wireless Headphones,Electronics,1,89.99,89.99,0.13,11.7,101.69,2024-02-17,completed

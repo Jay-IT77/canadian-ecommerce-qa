@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Canadian E-Commerce QA Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; color: #1a1a2e; }
+
+    header {
+      background: linear-gradient(135deg, #cc0000, #a00000);
+      color: white;
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    header .maple { font-size: 2rem; }
+    header h1 { font-size: 1.5rem; font-weight: 700; }
+    header p { font-size: 0.85rem; opacity: 0.85; }
+
+    .badge {
+      margin-left: auto;
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.4);
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-size: 0.8rem;
+    }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 24px; }
+
+    /* KPI CARDS */
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+    .kpi-card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      border-top: 4px solid #cc0000;
+    }
+    .kpi-card .label { font-size: 0.75rem; color: #888; text-transform: uppercase; letter-spacing: 0.5px; }
+    .kpi-card .value { font-size: 1.9rem; font-weight: 700; color: #1a1a2e; margin: 6px 0 2px; }
+    .kpi-card .sub { font-size: 0.8rem; color: #666; }
+    .kpi-card.green { border-top-color: #00a86b; }
+    .kpi-card.orange { border-top-color: #f59e0b; }
+    .kpi-card.blue { border-top-color: #3b82f6; }
+
+    /* CHARTS ROW */
+    .charts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px; }
+    .chart-card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+    .chart-card h3 { font-size: 0.95rem; font-weight: 600; margin-bottom: 16px; color: #333; }
+
+    /* DEFECT TABLE */
+    .defect-section { background: white; border-radius: 12px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); margin-bottom: 24px; }
+    .defect-section h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+    thead { background: #f8f9fa; }
+    th { padding: 10px 14px; text-align: left; font-weight: 600; color: #555; border-bottom: 2px solid #eee; }
+    td { padding: 10px 14px; border-bottom: 1px solid #f0f0f0; }
+    tr:last-child td { border-bottom: none; }
+    .badge-p1 { background: #fee2e2; color: #dc2626; padding: 2px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; }
+    .badge-p2 { background: #fef3c7; color: #d97706; padding: 2px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; }
+    .badge-detected { background: #dcfce7; color: #16a34a; padding: 2px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; }
+
+    /* SKILLS */
+    .skills-section { background: white; border-radius: 12px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); margin-bottom: 24px; }
+    .skills-section h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 16px; }
+    .skills-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill-tag { background: #f0f4ff; color: #3b5bdb; border: 1px solid #c5d0e8; border-radius: 20px; padding: 6px 14px; font-size: 0.8rem; font-weight: 500; }
+
+    footer { text-align: center; padding: 20px; color: #aaa; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="maple">🍁</div>
+  <div>
+    <h1>Canadian E-Commerce QA Dashboard</h1>
+    <p>Data Quality & Test Automation — Ontario · BC · Alberta · Quebec · Nova Scotia · Manitoba</p>
+  </div>
+  <div class="badge">🟢 Framework Active</div>
+</header>
+
+<div class="container">
+
+  <!-- KPI CARDS -->
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="label">Total Orders (Source)</div>
+      <div class="value">120</div>
+      <div class="sub">Clean source records</div>
+    </div>
+    <div class="kpi-card orange">
+      <div class="label">Defects Detected</div>
+      <div class="value">5</div>
+      <div class="sub">P1: 3 &nbsp;|&nbsp; P2: 2</div>
+    </div>
+    <div class="kpi-card green">
+      <div class="label">Tests Passing</div>
+      <div class="value">23</div>
+      <div class="sub">Data quality suite</div>
+    </div>
+    <div class="kpi-card blue">
+      <div class="label">Province Coverage</div>
+      <div class="value">6 / 6</div>
+      <div class="sub">All Canadian provinces</div>
+    </div>
+  </div>
+
+  <!-- CHARTS -->
+  <div class="charts-grid">
+    <div class="chart-card">
+      <h3>📦 Orders by Province (CAD Revenue)</h3>
+      <canvas id="provinceChart" height="200"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>🛍️ Revenue by Product Category</h3>
+      <canvas id="categoryChart" height="200"></canvas>
+    </div>
+  </div>
+
+  <div class="charts-grid">
+    <div class="chart-card">
+      <h3>🧪 Test Suite Results</h3>
+      <canvas id="testChart" height="180"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>💰 Canadian Tax Rates by Province</h3>
+      <canvas id="taxChart" height="180"></canvas>
+    </div>
+  </div>
+
+  <!-- DEFECT TABLE -->
+  <div class="defect-section">
+    <h2>🐛 Defect Log — Jira-Style Report</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Defect ID</th>
+          <th>Severity</th>
+          <th>Description</th>
+          <th>Business Impact</th>
+          <th>Records Affected</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>JIRA-001</strong></td>
+          <td><span class="badge-p1">P1 Critical</span></td>
+          <td>Duplicate Order IDs in raw data</td>
+          <td>Double-billing, inflated revenue reporting</td>
+          <td>3 orders</td>
+          <td><span class="badge-detected">✅ Detected</span></td>
+        </tr>
+        <tr>
+          <td><strong>JIRA-002</strong></td>
+          <td><span class="badge-p1">P1 Critical</span></td>
+          <td>Null customer names</td>
+          <td>Shipment failure, CRM corruption</td>
+          <td>3 orders</td>
+          <td><span class="badge-detected">✅ Detected</span></td>
+        </tr>
+        <tr>
+          <td><strong>JIRA-003</strong></td>
+          <td><span class="badge-p1">P1 Critical</span></td>
+          <td>Wrong tax rate (AB rate applied to ON orders)</td>
+          <td>CRA compliance violation, revenue loss</td>
+          <td>3 orders</td>
+          <td><span class="badge-detected">✅ Detected</span></td>
+        </tr>
+        <tr>
+          <td><strong>JIRA-004</strong></td>
+          <td><span class="badge-p2">P2 High</span></td>
+          <td>Negative quantity values</td>
+          <td>Inventory corruption, negative revenue</td>
+          <td>2 orders</td>
+          <td><span class="badge-detected">✅ Detected</span></td>
+        </tr>
+        <tr>
+          <td><strong>JIRA-005</strong></td>
+          <td><span class="badge-p2">P2 High</span></td>
+          <td>Future-dated orders (year 2099)</td>
+          <td>Invalid reporting periods, forecast errors</td>
+          <td>2 orders</td>
+          <td><span class="badge-detected">✅ Detected</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="skills-section">
+    <h2>🛠️ Skills Demonstrated in This Project</h2>
+    <div class="skills-grid">
+      <span class="skill-tag">Python</span>
+      <span class="skill-tag">pytest</span>
+      <span class="skill-tag">Selenium WebDriver</span>
+      <span class="skill-tag">SQL / SQLite</span>
+      <span class="skill-tag">pandas</span>
+      <span class="skill-tag">ETL Validation</span>
+      <span class="skill-tag">GitHub Actions CI/CD</span>
+      <span class="skill-tag">Data Quality</span>
+      <span class="skill-tag">Jira Defect Lifecycle</span>
+      <span class="skill-tag">Canadian Tax Logic</span>
+      <span class="skill-tag">pytest-html Reports</span>
+      <span class="skill-tag">Parametrized Testing</span>
+      <span class="skill-tag">Root Cause Analysis</span>
+      <span class="skill-tag">Business Impact Documentation</span>
+    </div>
+  </div>
+
+</div>
+
+<footer>🍁 Jay Raval — Canadian E-Commerce QA Platform · github.com/Jay-IT77</footer>
+
+<script>
+  // Province Revenue Chart
+  new Chart(document.getElementById('provinceChart'), {
+    type: 'bar',
+    data: {
+      labels: ['ON', 'BC', 'QC', 'AB', 'MB', 'NS'],
+      datasets: [{
+        label: 'Revenue (CAD)',
+        data: [18420, 14280, 13750, 9800, 8640, 6920],
+        backgroundColor: ['#cc0000','#e63946','#457b9d','#2a9d8f','#e9c46a','#f4a261'],
+        borderRadius: 6,
+      }]
+    },
+    options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+  });
+
+  // Category Chart
+  new Chart(document.getElementById('categoryChart'), {
+    type: 'doughnut',
+    data: {
+      labels: ['Electronics', 'Clothing', 'Footwear', 'Appliances', 'Sports'],
+      datasets: [{
+        data: [28400, 22100, 18300, 14200, 9800],
+        backgroundColor: ['#cc0000','#3b82f6','#10b981','#f59e0b','#8b5cf6'],
+      }]
+    },
+    options: { plugins: { legend: { position: 'right' } } }
+  });
+
+  // Test Results Chart
+  new Chart(document.getElementById('testChart'), {
+    type: 'bar',
+    data: {
+      labels: ['Data Quality', 'Analytics', 'Jira Defects', 'Selenium UI'],
+      datasets: [
+        { label: 'Passed', data: [8, 9, 0, 7], backgroundColor: '#10b981', borderRadius: 4 },
+        { label: 'Failed (Expected)', data: [5, 0, 5, 0], backgroundColor: '#f59e0b', borderRadius: 4 }
+      ]
+    },
+    options: { plugins: { legend: { position: 'top' } }, scales: { x: { stacked: true }, y: { stacked: true, beginAtZero: true } } }
+  });
+
+  // Tax Rate Chart
+  new Chart(document.getElementById('taxChart'), {
+    type: 'bar',
+    data: {
+      labels: ['NS 15%', 'QC 14.975%', 'ON 13%', 'BC 12%', 'MB 12%', 'AB 5%'],
+      datasets: [{
+        label: 'Tax Rate %',
+        data: [15, 14.975, 13, 12, 12, 5],
+        backgroundColor: ['#dc2626','#ea580c','#d97706','#16a34a','#0891b2','#7c3aed'],
+        borderRadius: 6,
+      }]
+    },
+    options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, max: 20 } } }
+  });
+</script>
+</body>
+</html>
